@@ -1,0 +1,75 @@
+{
+  "company": {
+    "name": "SIMPARA SERVICES",
+    "tagline": "Entreprise multiservices de confiance",
+    "description": "SIMPARA SERVICES est une entreprise multiservices orientée vers des solutions concrètes pour les particuliers, les professionnels et les institutions. Nous intervenons avec rigueur dans le commerce général, le BTP, la librairie et papeterie, l’imprimerie et l’électronique.",
+    "mission": "Fournir des produits et prestations fiables, accessibles et adaptés aux réalités du marché local, tout en maintenant un haut niveau de professionnalisme.",
+    "vision": "Devenir une référence régionale en services intégrés grâce à la qualité d’exécution, la transparence et la satisfaction durable des clients.",
+    "phone": "+22370000000",
+    "phone_display": "+223 70 00 00 00",
+    "whatsapp": "+22370000000",
+    "email": "contact@simpara-services.com",
+    "address": "Bamako, Mali"
+  },
+  "services": [
+    {
+      "title": "Commerce général",
+      "short": "Approvisionnement de produits variés pour entreprises et particuliers.",
+      "details": "Nous mettons à disposition des produits de consommation courante et du matériel spécifique selon les besoins des clients, avec un accompagnement sérieux sur le choix et la disponibilité."
+    },
+    {
+      "title": "BTP",
+      "short": "Travaux de construction, rénovation et suivi de chantiers.",
+      "details": "Nos équipes interviennent sur des projets de bâtiment et d’aménagement avec une organisation rigoureuse, le respect des délais et une exécution conforme aux attentes techniques."
+    },
+    {
+      "title": "Librairie & papeterie",
+      "short": "Fournitures scolaires, administratives et bureautiques.",
+      "details": "Nous proposons une gamme complète d’articles pour écoles, bureaux et structures administratives, avec des solutions adaptées aux achats individuels et en volume."
+    },
+    {
+      "title": "Imprimerie",
+      "short": "Conception et impression de supports de communication.",
+      "details": "SIMPARA SERVICES réalise vos supports imprimés professionnels : cartes, affiches, flyers, documents administratifs, avec une attention particulière à la qualité de finition."
+    },
+    {
+      "title": "Électronique",
+      "short": "Fourniture d’équipements et solutions électroniques utiles.",
+      "details": "Nous proposons des équipements électroniques sélectionnés pour leur fiabilité et leur utilité, avec des conseils adaptés au besoin réel du client."
+    }
+  ],
+  "products": [
+    {
+      "name": "Kit fournitures scolaires",
+      "category": "Librairie & papeterie",
+      "description": "Ensembles de cahiers, stylos, classeurs et accessoires pour élèves et établissements."
+    },
+    {
+      "name": "Supports imprimés institutionnels",
+      "category": "Imprimerie",
+      "description": "Flyers, affiches, badges et documents de communication pour entreprises et associations."
+    },
+    {
+      "name": "Fournitures de bureau",
+      "category": "Commerce général",
+      "description": "Matériel et consommables pour l’organisation quotidienne des bureaux."
+    },
+    {
+      "name": "Travaux de rénovation",
+      "category": "BTP",
+      "description": "Réalisation de travaux d’amélioration intérieure et extérieure pour locaux professionnels et résidentiels."
+    },
+    {
+      "name": "Équipements électroniques utiles",
+      "category": "Électronique",
+      "description": "Petits équipements pour usage professionnel et personnel, sélectionnés selon la fiabilité."
+    }
+  ],
+  "capacities": [
+    "Équipe polyvalente avec expérience terrain dans plusieurs secteurs.",
+    "Engagement fort sur le respect des délais convenus.",
+    "Approche orientée qualité et satisfaction client durable.",
+    "Capacité d’adaptation aux besoins spécifiques des entreprises et institutions.",
+    "Communication claire et suivi régulier des projets."
+  ]
+}
